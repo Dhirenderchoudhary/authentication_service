@@ -1,0 +1,53 @@
+{
+  "name": "authentication-service",
+  "description": "TypeScript authentication API with Express, PostgreSQL, Drizzle ORM, JWT auth, and email verification.",
+  "type": "module",
+  "packageManager": "pnpm@11.1.1",
+  "license": "MIT",
+  "author": {
+    "name": "Dhirenderchoudhary",
+    "url": "https://github.com/Dhirenderchoudhary"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dhirenderchoudhary/authentication-service.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dhirenderchoudhary/authentication-service/issues"
+  },
+  "homepage": "https://github.com/Dhirenderchoudhary/authentication-service#readme",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=11.0.0"
+  },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "build": "tsc -p .",
+    "dev": "tsx watch src/server.ts",
+    "studio": "drizzle-kit studio",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.5.0",
+    "@types/nodemailer": "^8.0.0",
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "^0.31.10",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.3.1",
+    "drizzle-orm": "^0.45.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mailtrap": "^4.5.1",
+    "nodemailer": "^8.0.5",
+    "pg": "^8.20.0",
+    "zod": "^4.3.6"
+  }
+}
